@@ -1,0 +1,8 @@
+[package]
+org = "ayham"
+name = "ignition_ai_ballerina_triage_api"
+version = "0.1.0"
+distribution = "2201.13.3"
+
+[build-options]
+observabilityIncluded = true
